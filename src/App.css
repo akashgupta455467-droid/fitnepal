@@ -1,0 +1,189 @@
+/* Navbar container */
+.navbar {
+  background: linear-gradient(90deg, #ff6a00, #ee0979, #00c6ff, #0072ff);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  padding: 12px 25px;
+  transition: all 0.5s ease;
+}
+
+/* Navbar brand */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 24px;
+  color: white !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Nav links */
+.navbar-nav .nav-link {
+  color: white !important;
+  margin: 0 10px;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+/* Search button and input */
+.navbar .form-control {
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.navbar .form-control:focus {
+  box-shadow: 0 0 6px rgba(255,255,255,0.5);
+  border: 1px solid white;
+}
+
+.navbar .btn-outline-success {
+  border-radius: 10px;
+  border: 2px solid white;
+  color: white;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.navbar .btn-outline-success:hover {
+  background-color: white;
+  color: #0072ff;
+  transform: scale(1.05);
+}
+
+/* Navbar toggler icon (for mobile) */
+.navbar-toggler {
+  border-color: white;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/ %3E%3C/svg%3E");
+}
+.nav-link {
+    /* Initial state */
+    color: black;
+    text-decoration: none; /* Remove default underline */
+    padding-bottom: 5px; /* Space for the "underline" border */
+    border-bottom: 2px solid transparent; /* Transparent border initially */
+    transition: all 0.3s ease; /* Smooth transition */
+}
+
+.nav-link.active,
+.nav-link:hover {
+    /* Styles for the active (clicked/current) link and hover state */
+    color:orange; /* Change text color */
+    border-bottom-color: orange; /* Change underline color */
+    border-color: #ff6a00;
+    border-bottom-right-radius: orange;
+    border-bottom-left-radius: orange;
+    
+}
+
+
+p{
+  text-align: left;
+
+}
+
+h3{
+text-align: center;
+color:#ee0979;
+text-underline-offset: calc();
+text-underline-position: below;
+
+
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbar-nav {
+    text-align: center;
+  }
+
+  .navbar-nav .nav-link {
+    margin: 5px 0;
+  }
+}
+.image-container{
+  image-resolution: calc();
+  position: center;
+  position: relative;
+  display: inline-block;
+}
+.image-container img{
+  width:200%;
+  height: 200%;;
+  display: block;
+  position: center;
+  text-align: center;
+}
+
+
+
+.image-container {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  height: 300px;
+}
+
+.image-container img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+/* Text Overlay */
+.text-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+
+.text-overlay h3 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-size: xx-large;
+  font-weight: 200;
+  font-style: italic;
+  transform: translate(160px, 0px);
+
+}
+
+
+.text-overlay h2{
+  color: #ff6a00;
+  font-size: large;
+  text-align: left;
+  font-style: italic;
+  font-size: xx-large;
+ top: 0%;
+ transform: translate(-170px, 0px);
+
+}
+
+/* 3. The floating circle */
+.rectangle-overlay {
+color: violet;
+text-align: justify;
+transform: translate(200px, 0px);
+font-weight: 1000;
+font-size: larger;
+}
+.text-overlay h4{
+  color: aquamarine;
+  font-size: x-large;
+  transform: translate(-180px, 0px);
+};
+.text-overlayy h1{
+  transform: translate(0px, 1000px);
+}
